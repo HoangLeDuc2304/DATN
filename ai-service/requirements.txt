@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+pymupdf
+pytesseract
+Pillow
+sentence-transformers
+qdrant-client
+openai
+python-multipart
+pytest
+httpx
+neo4j>=5.20

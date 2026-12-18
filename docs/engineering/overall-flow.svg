@@ -1,0 +1,242 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1060" viewBox="0 0 1800 1060" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DB2777"/>
+    </marker>
+    <style>
+      .t{font-size:16px;font-weight:700;fill:#0f172a}
+      .s{font-size:12.5px;fill:#475569}
+      .l{font-size:12px;fill:#334155;font-style:italic}
+      .ln{stroke:#334155;stroke-width:1.6;fill:none}
+      .ev{stroke:#DB2777;stroke-width:1.6;fill:none;stroke-dasharray:6 4}
+      .h{font-size:18px;font-weight:700;fill:#0f172a}
+      .st{font-size:14px;font-weight:700;fill:#0f172a}
+      .sd{font-size:12.5px;fill:#475569}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1060" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="60" y="52" font-size="28" font-weight="800" fill="#0f172a">Enterprise AI Platform — Luồng tổng thể</text>
+  <text x="1740" y="52" font-size="14" fill="#64748b" text-anchor="end">Microservice · GraphRAG · Agent dựa luật · Docker Compose</text>
+
+  <!-- ===== Users ===== -->
+  <g>
+    <rect x="60" y="85" width="235" height="62" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="177" y="111" class="t" text-anchor="middle">Nhân viên</text>
+    <text x="177" y="132" class="s" text-anchor="middle">hỏi đáp · nghỉ phép · ticket IT · giờ làm</text>
+    <rect x="335" y="85" width="235" height="62" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="452" y="111" class="t" text-anchor="middle">Quản lý</text>
+    <text x="452" y="132" class="s" text-anchor="middle">duyệt đơn · giao việc · đánh giá</text>
+    <rect x="610" y="85" width="235" height="62" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="727" y="111" class="t" text-anchor="middle">Hỗ trợ IT</text>
+    <text x="727" y="132" class="s" text-anchor="middle">xử lý yêu cầu IT (có AI gợi ý)</text>
+    <rect x="885" y="85" width="235" height="62" rx="12" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="1002" y="111" class="t" text-anchor="middle">Quản trị (ADMIN)</text>
+    <text x="1002" y="132" class="s" text-anchor="middle">tài liệu · người dùng · giám sát AI</text>
+  </g>
+  <path class="ln" d="M177,147 L470,203" marker-end="url(#a)"/>
+  <path class="ln" d="M452,147 L550,203" marker-end="url(#a)"/>
+  <path class="ln" d="M727,147 L630,203" marker-end="url(#a)"/>
+  <path class="ln" d="M1002,147 L710,203" marker-end="url(#a)"/>
+
+  <!-- ===== Frontend ===== -->
+  <rect x="390" y="205" width="400" height="60" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="590" y="230" class="t" text-anchor="middle">Frontend · React + Vite + antd</text>
+  <text x="590" y="250" class="s" text-anchor="middle">:3000 (nginx) — giao diện, trích dẫn, xem tệp gốc</text>
+  <path class="ln" d="M590,265 L590,303" marker-end="url(#a)"/>
+  <text x="600" y="289" class="l">REST /api, WebSocket /ws + JWT</text>
+
+  <!-- ===== Gateway ===== -->
+  <rect x="240" y="305" width="700" height="66" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="590" y="332" class="t" text-anchor="middle">API Gateway · Spring Cloud Gateway :8080</text>
+  <text x="590" y="354" class="s" text-anchor="middle">định tuyến · ngắt mạch · gắn X-Request-Id · hỏi identity kiểm tra tài khoản · chặn /internal/**</text>
+  <path class="ln" d="M590,371 L590,394 M158,394 L1022,394"/>
+  <path class="ln" d="M158,394 L158,438" marker-end="url(#a)"/>
+  <path class="ln" d="M374,394 L374,438" marker-end="url(#a)"/>
+  <path class="ln" d="M590,394 L590,438" marker-end="url(#a)"/>
+  <path class="ln" d="M806,394 L806,438" marker-end="url(#a)"/>
+  <path class="ln" d="M1022,394 L1022,438" marker-end="url(#a)"/>
+
+  <!-- ===== Backend group ===== -->
+  <rect x="45" y="418" width="1090" height="160" rx="16" fill="none" stroke="#94a3b8" stroke-dasharray="5 5"/>
+  <text x="182" y="413" font-size="11.5" fill="#64748b">Backend Java · 1 service = 1 DB</text>
+
+  <g>
+    <rect x="60" y="440" width="196" height="125" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="158" y="465" class="t" text-anchor="middle">identity-service</text>
+    <text x="158" y="483" class="s" text-anchor="middle">:8081</text>
+    <text x="158" y="502" class="s" text-anchor="middle">tài khoản, phòng ban</text>
+    <text x="158" y="519" class="s" text-anchor="middle">hồ sơ, ký token JWT</text>
+    <rect x="80" y="531" width="156" height="24" rx="6" fill="#fff" stroke="#059669"/>
+    <text x="158" y="548" font-size="12" fill="#065f46" text-anchor="middle">identity_db</text>
+
+    <rect x="276" y="440" width="196" height="125" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="374" y="465" class="t" text-anchor="middle">document-service</text>
+    <text x="374" y="483" class="s" text-anchor="middle">:8082</text>
+    <text x="374" y="502" class="s" text-anchor="middle">tài liệu, phiên bản</text>
+    <text x="374" y="519" class="s" text-anchor="middle">duyệt 4 mắt, hàng đợi nạp</text>
+    <rect x="296" y="531" width="156" height="24" rx="6" fill="#fff" stroke="#059669"/>
+    <text x="374" y="548" font-size="12" fill="#065f46" text-anchor="middle">document_db</text>
+
+    <rect x="492" y="440" width="196" height="125" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="590" y="465" class="t" text-anchor="middle">assistant-service</text>
+    <text x="590" y="483" class="s" text-anchor="middle">:8083</text>
+    <text x="590" y="502" class="s" text-anchor="middle">hỏi đáp, lịch sử chat</text>
+    <text x="590" y="519" class="s" text-anchor="middle">rate limit, audit AI (che PII)</text>
+    <rect x="512" y="531" width="156" height="24" rx="6" fill="#fff" stroke="#059669"/>
+    <text x="590" y="548" font-size="12" fill="#065f46" text-anchor="middle">assistant_db + Redis</text>
+
+    <rect x="708" y="440" width="196" height="125" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="806" y="465" class="t" text-anchor="middle">workplace-service</text>
+    <text x="806" y="483" class="s" text-anchor="middle">:8084</text>
+    <text x="806" y="502" class="s" text-anchor="middle">nghỉ phép, ticket IT</text>
+    <text x="806" y="519" class="s" text-anchor="middle">thông báo + WebSocket</text>
+    <rect x="728" y="531" width="156" height="24" rx="6" fill="#fff" stroke="#059669"/>
+    <text x="806" y="548" font-size="12" fill="#065f46" text-anchor="middle">workplace_db</text>
+
+    <rect x="924" y="440" width="196" height="125" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+    <text x="1022" y="465" class="t" text-anchor="middle">work-service</text>
+    <text x="1022" y="483" class="s" text-anchor="middle">:8085</text>
+    <text x="1022" y="502" class="s" text-anchor="middle">giao việc, giờ làm</text>
+    <text x="1022" y="519" class="s" text-anchor="middle">đánh giá định kỳ</text>
+    <rect x="944" y="531" width="156" height="24" rx="6" fill="#fff" stroke="#059669"/>
+    <text x="1022" y="548" font-size="12" fill="#065f46" text-anchor="middle">work_db</text>
+  </g>
+
+  <!-- event lines -->
+  <path class="ev" d="M98,565 L98,613" marker-start="url(#ap)" marker-end="url(#ap)"/>
+  <path class="ev" d="M314,565 L314,613" marker-start="url(#ap)" marker-end="url(#ap)"/>
+  <path class="ev" d="M530,565 L530,613" marker-start="url(#ap)" marker-end="url(#ap)"/>
+  <path class="ev" d="M746,565 L746,613" marker-start="url(#ap)" marker-end="url(#ap)"/>
+  <path class="ev" d="M962,565 L962,613" marker-start="url(#ap)" marker-end="url(#ap)"/>
+
+  <!-- service → ai-service -->
+  <path class="ln" d="M430,565 L430,728" marker-end="url(#a)"/>
+  <path class="ln" d="M590,565 L590,728" marker-end="url(#a)"/>
+  <path class="ln" d="M760,565 L760,728" marker-end="url(#a)"/>
+  <!-- ===== RabbitMQ ===== -->
+  <rect x="60" y="615" width="1060" height="48" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+  <text x="80" y="637" font-size="15" font-weight="700" fill="#9d174d">RabbitMQ · enterprise.events</text>
+  <text x="80" y="655" font-size="12" fill="#9d174d">user.upserted · document.index-changed · leave / ticket / holiday.changed · notification.requested — outbox → inbox, hàng đợi lỗi DLQ</text>
+
+  <rect x="366" y="680" width="58" height="34" fill="#fff"/>
+  <text x="422" y="694" class="l" text-anchor="end">extract,</text>
+  <text x="422" y="709" class="l" text-anchor="end">ingest</text>
+  <text x="598" y="702" class="l">chat / ask</text>
+  <text x="768" y="694" class="l">phân loại,</text>
+  <text x="768" y="709" class="l">gợi ý ticket</text>
+
+  <!-- ===== ai-service ===== -->
+  <rect x="370" y="730" width="440" height="108" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="1.8"/>
+  <text x="590" y="756" class="t" text-anchor="middle">ai-service · Python FastAPI :8001</text>
+  <text x="590" y="778" class="s" text-anchor="middle">trích xuất PDF/DOCX/XLSX · OCR tiếng Việt + sửa dấu · chia đoạn · nhúng</text>
+  <text x="590" y="797" class="s" text-anchor="middle">truy xuất lai (vector + toàn văn + đồ thị) · RRF · cross-encoder rerank</text>
+  <text x="590" y="816" class="s" text-anchor="middle">agent dựa luật R1–R9 · guardrails chống chèn lệnh · chính sách LLM</text>
+
+  <!-- stores -->
+  <rect x="880" y="730" width="240" height="48" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+  <text x="1000" y="751" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Qdrant</text>
+  <text x="1000" y="768" class="s" text-anchor="middle">vector store (embedding)</text>
+  <rect x="880" y="790" width="240" height="48" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="1.5"/>
+  <text x="1000" y="811" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">Neo4j</text>
+  <text x="1000" y="828" class="s" text-anchor="middle">knowledge graph (thực thể, luật)</text>
+  <path class="ln" d="M810,754 L878,754" marker-start="url(#a)" marker-end="url(#a)"/>
+  <path class="ln" d="M810,814 L878,814" marker-start="url(#a)" marker-end="url(#a)"/>
+
+  <!-- legend -->
+  <rect x="60" y="730" width="280" height="108" rx="10" fill="#fff" stroke="#cbd5e1"/>
+  <text x="76" y="752" font-size="13" font-weight="700" fill="#0f172a">Chú thích</text>
+  <path class="ln" d="M76,772 L126,772" marker-end="url(#a)"/>
+  <text x="136" y="776" font-size="12" fill="#334155">REST đồng bộ</text>
+  <path class="ev" d="M76,794 L126,794" marker-end="url(#ap)"/>
+  <text x="136" y="798" font-size="12" fill="#334155">sự kiện bất đồng bộ (RabbitMQ)</text>
+  <text x="76" y="820" font-size="11.5" fill="#64748b">REST nội bộ: workplace/work → identity</text>
+  <text x="76" y="834" font-size="11.5" fill="#64748b">/internal/users; work → workplace</text>
+
+  <!-- LLM -->
+  <path class="ln" d="M590,838 L590,903" marker-end="url(#a)"/>
+  <text x="600" y="870" class="l">HTTPS — chỉ đoạn trích có độ mật cho phép</text>
+  <line x1="45" y1="885" x2="1135" y2="885" stroke="#E11D48" stroke-dasharray="3 5" stroke-width="1.2"/>
+  <text x="60" y="879" font-size="11.5" fill="#E11D48">ranh giới tin cậy — dữ liệu chỉ rời hệ thống qua lời gọi LLM</text>
+  <rect x="250" y="905" width="680" height="62" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="590" y="931" class="t" text-anchor="middle">LLM bên ngoài · Groq · Gemini · OpenRouter · DeepSeek · Anthropic</text>
+  <text x="590" y="952" class="s" text-anchor="middle">chuỗi dự phòng + kiểm chứng câu trả lời · tuỳ chọn Ollama cục bộ (profile local-llm)</text>
+
+  <text x="60" y="1010" font-size="12.5" fill="#64748b">Triển khai: Docker Compose một máy · PostgreSQL (5 database, 5 login) · Redis · RabbitMQ · Qdrant · Neo4j · Jaeger theo vết (tuỳ chọn)</text>
+
+  <!-- ===== Right panel 1: Q&A flow ===== -->
+  <rect x="1170" y="85" width="590" height="510" rx="16" fill="#F8FAFC" stroke="#cbd5e1"/>
+  <text x="1192" y="117" class="h">① Đường đi của một câu hỏi</text>
+  <g>
+    <circle cx="1205" cy="152" r="13" fill="#0284C7"/><text x="1205" y="157" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+    <text x="1228" y="150" class="st">Người dùng gửi câu hỏi kèm JWT</text>
+    <text x="1228" y="168" class="sd">Frontend → POST /api/ai/chat → api-gateway</text>
+
+    <circle cx="1205" cy="202" r="13" fill="#D97706"/><text x="1205" y="207" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+    <text x="1228" y="200" class="st">Gateway hỏi identity-service</text>
+    <text x="1228" y="218" class="sd">tài khoản còn hợp lệ? bị khoá / đổi mật khẩu / đổi vai trò?</text>
+
+    <circle cx="1205" cy="252" r="13" fill="#059669"/><text x="1205" y="257" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+    <text x="1228" y="250" class="st">assistant-service kiểm tra đầu vào</text>
+    <text x="1228" y="268" class="sd">xác minh token, rate limit, vai trò, lấy 2 lượt hội thoại gần nhất</text>
+
+    <circle cx="1205" cy="302" r="13" fill="#059669"/><text x="1205" y="307" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+    <text x="1228" y="300" class="st">Tra bộ đệm Redis</text>
+    <text x="1228" y="318" class="sd">khoá = phiên bản KB + vai trò + câu hỏi → trúng thì trả ngay</text>
+
+    <circle cx="1205" cy="352" r="13" fill="#9333EA"/><text x="1205" y="357" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+    <text x="1228" y="350" class="st">ai-service: guardrails</text>
+    <text x="1228" y="368" class="sd">gắn cờ chèn lệnh, rào dữ liệu tài liệu trong &lt;tai_lieu&gt;</text>
+
+    <circle cx="1205" cy="402" r="13" fill="#9333EA"/><text x="1205" y="407" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+    <text x="1228" y="400" class="st">Truy xuất lai Qdrant + Neo4j</text>
+    <text x="1228" y="418" class="sd">vector + toàn văn + thực thể + mở rộng đồ thị, lọc vai trò &amp; hiệu lực</text>
+
+    <circle cx="1205" cy="452" r="13" fill="#9333EA"/><text x="1205" y="457" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+    <text x="1228" y="450" class="st">Xếp hạng &amp; chọn bằng chứng</text>
+    <text x="1228" y="468" class="sd">RRF → cross-encoder → cổng điểm, dạng câu hỏi; không đủ thì từ chối</text>
+
+    <circle cx="1205" cy="502" r="13" fill="#E11D48"/><text x="1205" y="507" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+    <text x="1228" y="500" class="st">Gọi LLM theo độ mật tài liệu</text>
+    <text x="1228" y="518" class="sd">sinh câu trả lời, rồi kiểm chứng lại với đoạn trích</text>
+
+    <circle cx="1205" cy="552" r="13" fill="#059669"/><text x="1205" y="557" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+    <text x="1228" y="550" class="st">Lưu &amp; trả kết quả</text>
+    <text x="1228" y="568" class="sd">lịch sử + audit (che PII), cache nếu sạch, trích dẫn tới mục/trang</text>
+  </g>
+
+  <!-- ===== Right panel 2: Document lifecycle ===== -->
+  <rect x="1170" y="615" width="590" height="395" rx="16" fill="#F8FAFC" stroke="#cbd5e1"/>
+  <text x="1192" y="647" class="h">② Vòng đời tài liệu (nạp tri thức)</text>
+  <g font-size="13">
+    <rect x="1192" y="664" width="546" height="36" rx="18" fill="#EEF2FF" stroke="#6366F1"/>
+    <text x="1212" y="687" fill="#0f172a"><tspan font-weight="700">Tải lên</tspan> — ADMIN chọn mức mật; kiểm tra đuôi + byte đầu tệp</text>
+    <path class="ln" d="M1465,700 L1465,712" marker-end="url(#a)"/>
+
+    <rect x="1192" y="714" width="546" height="36" rx="18" fill="#F3E8FF" stroke="#9333EA"/>
+    <text x="1212" y="737" fill="#0f172a"><tspan font-weight="700">PROCESSING</tspan> — trích xuất, OCR + sửa dấu, chia đoạn (ai-service)</text>
+    <path class="ln" d="M1465,750 L1465,762" marker-end="url(#a)"/>
+
+    <rect x="1192" y="764" width="546" height="36" rx="18" fill="#F3E8FF" stroke="#9333EA"/>
+    <text x="1212" y="787" fill="#0f172a"><tspan font-weight="700">INGESTED</tspan> — so sánh với kho: trùng / bản mới / bản cũ / sửa một phần</text>
+    <path class="ln" d="M1465,800 L1465,812" marker-end="url(#a)"/>
+
+    <rect x="1192" y="814" width="546" height="36" rx="18" fill="#FEF3C7" stroke="#D97706"/>
+    <text x="1212" y="837" fill="#0f172a"><tspan font-weight="700">PENDING_REVIEW</tspan> — chờ người khác người tải lên duyệt (4 mắt)</text>
+    <path class="ln" d="M1465,850 L1465,862" marker-end="url(#a)"/>
+
+    <rect x="1192" y="864" width="546" height="36" rx="18" fill="#ECFDF5" stroke="#059669"/>
+    <text x="1212" y="887" fill="#0f172a"><tspan font-weight="700">APPROVED → Published</tspan> — nạp vector + đồ thị, phát index-changed</text>
+    <path class="ln" d="M1465,900 L1465,912" marker-end="url(#a)"/>
+
+    <rect x="1192" y="914" width="546" height="36" rx="18" fill="#F1F5F9" stroke="#475569"/>
+    <text x="1212" y="937" fill="#0f172a"><tspan font-weight="700">Retired</tspan> — ngừng hiệu lực, xoá vector (có thể khôi phục)</text>
+  </g>
+  <text x="1192" y="976" font-size="12" fill="#64748b">Nhánh lỗi: PROCESSING → FAILED · PENDING_REVIEW → REJECTED (kèm lý do)</text>
+  <text x="1192" y="995" font-size="12" fill="#64748b">Mỗi bước là một dòng ingestion_tasks — khởi động lại không mất tác vụ</text>
+</svg>

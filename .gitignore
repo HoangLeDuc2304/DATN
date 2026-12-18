@@ -1,0 +1,79 @@
+# Python & AI Service
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+ai-service/debug/
+ai-service/data/qdrant_storage/
+
+# Environment Variables
+.env
+
+# Backend & Maven
+target/
+**/target/
+.mvn/
+*.class
+backend/data/
+
+# IDE & Editor
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+# Word lock files
+~$*
+
+# Local database backups
+backups/
+
+# Local extra root certificates (see certs/README.md)
+certs/*.pem
+!certs/none.pem
+
+# Docker secrets (docker-compose.secrets.yml)
+secrets/
+.env.bak-*
+
+# Tool and editor logs
+.copilot-cockpit-logs/
+desktop.ini
+
+# Files the tests write on every run
+ai-service/data/test_outputs/
+
+# Screenshot tool of the thesis (docs/thesis/submission/tools/capture_ui.cjs)
+node_modules/
+
+# Copilot Cockpit local workspace files
+.vscode/.gitignore
+.vscode/mcp.json
+.vscode/scheduler.private.json
+.vscode/scheduler-config.lock*/
+.vscode/scheduler-config.transaction.json
+.vscode/copilot-cockpit.db
+.vscode/copilot-cockpit.db-migration.json
+.vscode/copilot-cockpit.private.json
+.vscode/copilot-cockpit/
+.vscode/cockpit-prompt-backups/
+.vscode/cockpit-input-uploads/
+.vscode/scheduler-prompt-backups/
+.vscode/scheduler-history/
+.vscode/copilot-cockpit-support/
+.github/hooks/
+.github/agents/todos/
+.github-scheduler-backups/
+.github/cockpit-prompt-backups/
+.github/scheduler-prompt-backups/
+
+# Thesis: only the main md files go to GitHub (images, diagram tools, pdf/docx stay local)
+docs/thesis/submission/assets/
+docs/thesis/submission/tools/
+docs/thesis/**/*.pdf
+docs/thesis/**/*.docx
+docs/*.pdf

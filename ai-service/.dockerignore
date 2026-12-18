@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+# Mounted by docker-compose.yml, not needed in the image
+data/
+debug/
