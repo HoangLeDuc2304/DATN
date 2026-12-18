@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Enterprise AI Platform
 
 Nền tảng tri thức và nghiệp vụ nội bộ cho doanh nghiệp: hỏi đáp trên tài liệu công ty có trích dẫn (OCR, GraphRAG, Agent dựa luật), nghỉ phép, yêu cầu IT có AI hỗ trợ, giao việc, giờ làm và đánh giá nhân viên định kỳ. Kiến trúc microservice: năm service Java, một API gateway và một service AI bằng Python.
@@ -252,3 +253,6 @@ khoản demo; nạp lại KB1/KB2 bằng `ai-service/data/kb/kb_export.cypher`
 | **Dừng hệ thống** | `docker compose down` |
 | **Dừng & Xóa sạch toàn bộ dữ liệu (Reset)** | `docker compose down -v` |
 
+=======
+# DATN
+>>>>>>> bcb4ac9a344686f9bf1ebb5076d1c8009700f90f
